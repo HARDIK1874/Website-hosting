@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>23rd March CSP Batch</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            min-height:100vh;
+            background:
+            linear-gradient(rgba(5,10,30,0.85), rgba(5,10,30,0.92)),
+            url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop');
+            background-size:cover;
+            background-position:center;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            overflow-x:hidden;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            text-align:center;
+            padding:50px 30px;
+            backdrop-filter:blur(10px);
+            background:rgba(255,255,255,0.05);
+            border:1px solid rgba(255,255,255,0.1);
+            border-radius:24px;
+            box-shadow:0 8px 40px rgba(0,0,0,0.4);
+            animation:fadeIn 1s ease;
+        }
+
+        .badge{
+            display:inline-block;
+            padding:8px 18px;
+            border-radius:50px;
+            background:rgba(0,255,170,0.15);
+            color:#00ffb3;
+            border:1px solid rgba(0,255,170,0.3);
+            font-size:14px;
+            margin-bottom:20px;
+            letter-spacing:1px;
+        }
+
+        h1{
+            font-size:55px;
+            font-weight:700;
+            margin-bottom:15px;
+            line-height:1.2;
+        }
+
+        .highlight{
+            color:#00d9ff;
+        }
+
+        .subtitle{
+            max-width:750px;
+            margin:auto;
+            color:rgba(255,255,255,0.75);
+            font-size:18px;
+            line-height:1.7;
+            margin-bottom:40px;
+        }
+
+        .button{
+            background:linear-gradient(135deg,#00d9ff,#0066ff);
+            color:white;
+            border:none;
+            padding:16px 38px;
+            font-size:18px;
+            font-weight:600;
+            border-radius:14px;
+            cursor:pointer;
+            transition:0.3s ease;
+            box-shadow:0 8px 25px rgba(0,102,255,0.4);
+        }
+
+        .button:hover{
+            transform:translateY(-3px) scale(1.03);
+            box-shadow:0 10px 30px rgba(0,102,255,0.6);
+        }
+
+        .users-container{
+            margin-top:40px;
+            display:none;
+            grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+            gap:18px;
+            animation:slideDown 0.5s ease;
+        }
+
+        .user-card{
+            padding:16px;
+            border-radius:16px;
+            background:rgba(255,255,255,0.08);
+            border:1px solid rgba(255,255,255,0.08);
+            transition:0.3s;
+            font-weight:500;
+            color:white;
+        }
+
+        .user-card:hover{
+            transform:translateY(-5px);
+            background:rgba(0,217,255,0.15);
+            border-color:rgba(0,217,255,0.3);
+            box-shadow:0 10px 20px rgba(0,0,0,0.25);
+        }
+
+        .footer{
+            margin-top:50px;
+            color:rgba(255,255,255,0.5);
+            font-size:14px;
+        }
+
+        @keyframes fadeIn{
+            from{
+                opacity:0;
+                transform:translateY(20px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        @keyframes slideDown{
+            from{
+                opacity:0;
+                transform:translateY(-10px);
+            }
+            to{
+                opacity:1;
+                transform:translateY(0);
+            }
+        }
+
+        @media(max-width:768px){
+
+            h1{
+                font-size:36px;
+            }
+
+            .subtitle{
+                font-size:15px;
+            }
+
+            .button{
+                width:100%;
+            }
+
+            .container{
+                padding:35px 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="badge">
+            CYBER SECURITY TRAINING BATCH
+        </div>
+
+        <h1>
+            Welcome to <span class="highlight">23rd March CSP Batch</span>
+        </h1>
+
+        <p class="subtitle">
+            A collaborative space for future cyber security professionals learning,
+            building, and growing together through hands-on security practices,
+            ethical hacking concepts, and real-world training.
+        </p>
+
+        <button class="button" onclick="toggleUsers()">
+            View Batch Members
+        </button>
+
+        <div class="users-container" id="users">
+
+            <div class="user-card">Ganesh</div>
+            <div class="user-card">Adithya</div>
+            <div class="user-card">Yadav</div>
+            <div class="user-card">Sumeet</div>
+            <div class="user-card">Prathush</div>
+            <div class="user-card">Sudhansu</div>
+            <div class="user-card">Aneena</div>
+            <div class="user-card">Anshi</div>
+            <div class="user-card">Gayathri</div>
+            <div class="user-card">Hardik</div>
+            <div class="user-card">Mithila</div>
+            <div class="user-card">Nidhish</div>
+            <div class="user-card">Vikas</div>
+            <div class="user-card">Akhil</div>
+            <div class="user-card">Ameya</div>
+            <div class="user-card">Anjiali</div>
+            <div class="user-card">Anshita</div>
+            <div class="user-card">Arjun</div>
+            <div class="user-card">Ashinsh</div>
+            <div class="user-card">Bharath</div>
+            <div class="user-card">Debdwaipayan</div>
+            <div class="user-card">Deepanshi</div>
+            <div class="user-card">Dharshika</div>
+            <div class="user-card">Eshwar</div>
+            <div class="user-card">Hariohm</div>
+            <div class="user-card">Harsh</div>
+            <div class="user-card">Kamalakannan</div>
+            <div class="user-card">Karuna</div>
+            <div class="user-card">Kaushal</div>
+            <div class="user-card">Kiran</div>
+            <div class="user-card">Krish</div>
+            <div class="user-card">Kshitij</div>
+            <div class="user-card">Lokesh</div>
+            <div class="user-card">Mahi</div>
+            <div class="user-card">Manoj</div>
+            <div class="user-card">Martha</div>
+            <div class="user-card">Mithun</div>
+            <div class="user-card">Mudrika</div>
+            <div class="user-card">Muskan</div>
+            <div class="user-card">Faiz</div>
+            <div class="user-card">Neelesh</div>
+            <div class="user-card">Pankhuri</div>
+            <div class="user-card">Parneetha</div>
+            <div class="user-card">Pranav</div>
+            <div class="user-card">Prathmesh</div>
+            <div class="user-card">Pratiksha</div>
+            <div class="user-card">Ragul</div>
+            <div class="user-card">Sahil</div>
+            <div class="user-card">Sai</div>
+            <div class="user-card">Sakshi</div>
+            <div class="user-card">Shree</div>
+            <div class="user-card">Siriki</div>
+            <div class="user-card">Sirisanjana</div>
+            <div class="user-card">Soulsai</div>
+            <div class="user-card">Aswin</div>
+            <div class="user-card">Shashank</div>
+            <div class="user-card">Sumit</div>
+            <div class="user-card">Surya</div>
+            <div class="user-card">Tushar</div>
+            <div class="user-card">Vivek</div>
+            <div class="user-card">Yamini</div>
+
+        </div>
+
+        <div class="footer">
+            © 2026 | CSP Batch Community
+        </div>
+
+    </div>
+
+    <script>
+
+        function toggleUsers(){
+
+            const users = document.getElementById("users");
+
+            if(users.style.display === "grid"){
+                users.style.display = "none";
+            }
+            else{
+                users.style.display = "grid";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
